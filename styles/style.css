@@ -1,0 +1,25 @@
+/*div {
+  background-color: aqua;
+}
+
+#caixa {
+    background-color: blue;
+}
+
+.novoTitulo {
+    color: brown;
+}
+*/
+
+#caixa {
+    width: 300px; /* Largura do elemento */
+    margin: 100px auto; /* margem do lado de fora do elemento: 100px (em cima e embaixo) e auto nas laterais */
+    padding: 20px; /* espaco por dentro do elemento */ 
+    text-align: center; /* Texto alinhado ao centro */
+    border: 1px solid #cccccc;
+}
+
+button {
+    padding: 10px 15px;
+    cursor: pointer; /* Transforma o curso em maozinha */
+ } 
